@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "381981025432",
+    "project_id": "md-messenger-e9770",
+    "storage_bucket": "md-messenger-e9770.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:381981025432:android:d4432458bcc1d7a3a79ced",
+        "android_client_info": {
+          "package_name": "com.example.md_messenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAy9DR9rU5PPyND1c1ujUzl3EFQU-aIpbk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
